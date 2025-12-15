@@ -2,8 +2,7 @@ Welcome to the Howdy World wiki!
 
 ## Pair Programming with AI
 
-It's been a fun exercise for me to write these examples. My original work of hand-coded established the constructs of the project with some working examples. As more the project grew, so did the research time and modifications to the architecture. So I engaged an assistant that I could bounce ideas and perform some trial-and-error scenarios. With coding experience spanning four-decades, it was a pleasant to get valuable responses that could be _massaged_ into a working ecosystem.
-
+It's been a fun exercise for me to write these examples. My original work of hand-coded established the constructs of the project with some working examples. As more the project grew, so did the research time and modifications to the architecture. So I engaged an assistant that I could bounce ideas and perform some trial-and-error scenarios. With coding experience spanning four-decades, it was a pleasant to get valuable responses that could be _massaged_ into a working ecosystem. 
 
 ## ChatGPT 5.2 AI Synopsis
 
@@ -44,3 +43,5 @@ Now a word from my assistant:
 
 
 TL;DR AI is a great time-saver, but it makes mistakes, often straying from previously solved, and can at times be quite verbose. However, AI remains congenial while taking correction and gives great research and suggestions. It even helped debug spurious errors and warnings encountered along the way. Much like a mathematician uses a calculator to power through equations, software engineers can leverage AI to focus their mental efforts on "engineering", rather than countless hours of mundane typing. 
+
+Best of all, I can spend my precious time on things that truly matter: family, friends, faith, and freedom. 
