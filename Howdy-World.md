@@ -45,3 +45,5 @@ Now a word from my assistant:
 TL;DR AI is a great time-saver, but it makes mistakes, often straying from previously solved, and can at times be quite verbose. However, AI remains congenial while taking correction and gives great research and suggestions. It even helped debug spurious errors and warnings encountered along the way. Much like a mathematician uses a calculator to power through equations, software engineers can leverage AI to focus their mental efforts on "engineering", rather than countless hours of mundane typing. 
 
 Best of all, I can spend my precious time on things that truly matter: family, friends, faith, and freedom. 
+
+Peace Y'all!
